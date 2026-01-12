@@ -1,0 +1,7 @@
+{
+  "name": "sample",
+  "csvPath": "examples/data/sample.csv",
+  "jsonPath": "examples/data/sample.json",
+  "keyColumns": ["category", "id"],
+  "valueColumns": ["title", "description"]
+}

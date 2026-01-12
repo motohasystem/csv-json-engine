@@ -1,0 +1,26 @@
+{
+  "fruits": {
+    "apple": {
+      "title": "Apple",
+      "description": "A red or green fruit"
+    },
+    "banana": {
+      "title": "Banana",
+      "description": "A yellow curved fruit"
+    },
+    "orange": {
+      "title": "Orange",
+      "description": "A citrus fruit"
+    }
+  },
+  "vegetables": {
+    "carrot": {
+      "title": "Carrot",
+      "description": "An orange root vegetable"
+    },
+    "broccoli": {
+      "title": "Broccoli",
+      "description": "A green tree-like vegetable"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "csv-json-engine",
+  "version": "1.0.0",
+  "description": "Schema-driven CSV-JSON bidirectional converter",
+  "type": "module",
+  "main": "csv-json-engine.mjs",
+  "scripts": {
+    "example:to-csv": "node csv-json-engine.mjs to-csv --schema=sample",
+    "example:to-json": "node csv-json-engine.mjs to-json --schema=sample"
+  },
+  "keywords": [
+    "csv",
+    "json",
+    "converter",
+    "schema",
+    "bidirectional",
+    "excel"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
